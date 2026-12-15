@@ -4,7 +4,7 @@
 ![rank](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268/kiko719/honest-excuse-kiko/rank.svg)
 ![reward](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268/kiko719/honest-excuse-kiko/reward.svg)
 
-One-line entry for the make.fun competition `u-jackxyz72-the-honest-excuse-edcdb268` (The Honest Excuse).
+One-line entry for the make.fun competition [The Honest Excuse](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268) (`u-jackxyz72-the-honest-excuse-edcdb268`).
 
 ## Output
 
